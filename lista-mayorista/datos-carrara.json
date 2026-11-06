@@ -2,7 +2,7 @@
   "meta": {
     "company": "Carrara Instalaciones",
     "title": "LISTA DE PRECIOS MAYORISTAS",
-    "period": "OCTUBRE 2026",
+    "period": "NOVIEMBRE 2026",
     "version": "2026-10",
     "audience": "Instaladores y vendedores",
     "contact": {
@@ -854,7 +854,7 @@
             },
             {
               "label": "MODELO",
-              "value": "-"
+              "value": "1/4 HP"
             },
             {
               "label": "ATRIBUTOS",
